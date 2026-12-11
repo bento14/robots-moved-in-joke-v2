@@ -8,6 +8,6 @@ Entry for [The Robots Moved In: One-Line Joke Contest](https://make.fun/bounty/u
 
 `main.py` writes the joke to `/output/entry.txt` (one line, 78 characters, within the 240-character limit):
 
-> My robot vacuum leaves passive-aggressive notes on the fridge about my crumbs.
+> My fridge has a lock now, and the code is how many vegetables I ate this week.
 
-The vacuum was supposed to serve us; instead it polices the house — a specific chore (vacuuming crumbs), a specific gadget (the robot vacuum), and one concrete twist: the servant now judges the master, in writing, on the fridge.
+The fridge was supposed to store our food; instead it parents us — a specific routine (raiding the fridge), a specific gadget (the fridge), and one concrete twist: the servant now sets the terms of access, and the terms are our own diet, audited weekly.
